@@ -1,3 +1,5 @@
+> **Deprecated (2026-12-26):** do not start new work unless the user asks to revive it.
+
 # AGENTS.md - FloorPoV Contributor Guide
 
 ## Project Overview

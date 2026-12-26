@@ -1,3 +1,5 @@
+> **Deprecated (2026-12-26):** this project is no longer maintained.
+
 # FloorPoV
 
 > Windows desktop recording and combat-log analysis for World of Warcraft.
